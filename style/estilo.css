@@ -1,7 +1,8 @@
 header.nombre {
+    display: flex;
+    justify-content: center;
     background-color: blue;
     color: black;
-    text-align: center;
     padding: 10px;
 }
 
@@ -23,6 +24,8 @@ a:hover {
 }
 
 main {
+    display: flex;
+    flex-direction: column;
     padding: 15px;
     background-color: black;
     color: whitesmoke;
@@ -43,13 +46,24 @@ footer {
 }
 
 main.historia {
-    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
 figure {
     text-decoration: underline;
+    text-align: center;
 }
 
 img.zeta {
-    max-width: 50%;
+    display: block;
+    margin: 0 auto;
+    max-width: 60%;
+}
+
+main.obras {
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }

@@ -96,3 +96,21 @@ video {
     width: 500px;
     height: 200px;
 }
+
+main.giras {
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    width: 98%;
+}
+
+main.giras img {
+    width: 70%;
+}
+
+div.G {
+    display: grid;
+    grid-template-columns: 33% 33%;
+    justify-content: space-between;
+    gap: 20px;
+}

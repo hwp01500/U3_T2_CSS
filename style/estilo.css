@@ -66,4 +66,33 @@ main.obras {
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 98%;
+}
+div.discos img {
+    width: 80%;
+}
+
+div.discos audio {
+    width: 90%;
+}
+
+div.discos {
+    display: grid;
+    grid-template-columns: 32% 32% 32%;
+    gap: 20px;
+}
+
+
+div.video {
+    display: grid;
+    grid-template-columns: auto;
+    grid-template-rows: auto;
+    justify-content: center;
+    align-content: space-between;
+    padding: 50px;
+}
+
+video {
+    width: 500px;
+    height: 200px;
 }
